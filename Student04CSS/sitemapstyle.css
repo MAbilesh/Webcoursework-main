@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,200&display=swap');
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+}
+
+nav {
+    display: inline;
+    justify-content: center;
+    box-shadow: #eaf4fb;
+    border-radius: 10px;
+    background-color: #eaf4fb;
+  }
+  .navbar{
+    display: flex;
+    list-style: none;
+  }
+  li{
+    border-style: none;
+  }
+  .navbar a{
+    padding: 50px 20px;
+    color: #c6943f;
+    font-size: 1rem;
+    text-transform: uppercase;
+    font-weight: 500;
+    text-decoration: none;
+    margin-left: 70px;
+    margin-top: 20px;
+  }
+  .navbar a:hover{
+    border-radius: 0.2rem;
+    transition: 0.2s all linear;
+    background-color: #c6b18e;
+  }
+  .nav{
+    display: flex;
+    padding-left: 50px;
+    padding-top: 15px;
+  }
+
+  .pagelogo{
+    width: 100px;
+  }
+body {
+    background-image: url('../Student04Photos/background.jpg');
+    background-color: #c6943f;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
+#sitemaptitle {
+    text-align: center;
+    border: 5px solid #bd8b35;
+    background-image: url('../Student04Photos/background.jpg');
+    border-radius: 20px;
+    padding: auto;
+    margin-left: 60px;
+    margin-right: 60px;
+    color: rgba(255, 230, 187, 0.8);
+    font-family: Moderne Sans,sans-serif;
+    font-weight: bold;
+    font-size: 50px;
+    letter-spacing: 4rem;
+}
+
+.svgclass {
+    display: block;
+    max-width: auto;
+    margin-top: 30px;
+}
+  
+circle {
+    transition: fill 0.3s ease;
+    cursor: pointer;
+}
+  
+circle:hover {
+    fill: #e88a2a;
+    stroke-width: 10px;
+}
+  
+text {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    pointer-events: none;
+}
+  
+polyline {
+    fill: none;
+    stroke: #000;
+    stroke-width: 5px;
+    border-radius: 2px;
+}
+  
+footer {
+    background-color: #39393a93;
+    color: #f7efef;
+    padding: 20px 0;
+    text-align: center;
+  }
+  
+  .footer-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  
+  .footer-logo img {
+    height: 150px; 
+    width: auto;
+    margin-left: 400px;
+    border-radius: 10px;
+  }
+  
+  .developer-details {
+    text-align: right;
+  }
+  
+  .developer-details p {
+    margin-bottom: 5px;
+    font-size: 16px;
+    padding-right: 400px;
+  }
+  
+  .developer-details a {
+    color: #f7efef;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .developer-details a:hover {
+    color: #e88a2a;
+  }
+  
+  .footer-bottom {
+    margin-top: 20px;
+    text-align: center;
+  }
+  
+  .footer-bottom p, .footer-bottom a {
+    color: #f7efef;
+    margin-bottom: 5px;
+  }
+  
+  .back-to-top {
+    text-decoration: none;
+    background-color: #c6943f;
+    color: #f7efef;
+    padding: 8px 16px;
+    border-radius: 4px;
+  }
+  
+  .back-to-top:hover {
+    background-color: #e88a2a;
+  }

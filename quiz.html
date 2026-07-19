@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="theme-color" content="#120f1e">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz — ReelWave</title>
+<meta name="description" content="Test your entertainment knowledge with a 10-question quiz covering movies, sport, music and games.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="https://api.iconify.design/mdi:ticket-confirmation.svg?color=%23e8b84b">
+<style>
+  .quiz-wrap{ display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:start; }
+  .quiz-box{ background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:30px; box-shadow:var(--shadow-sm); display:none; }
+  .quiz-header{ display:flex; justify-content:space-between; align-items:center; font-family:var(--font-mono); font-size:.85rem; color:var(--gold-soft); margin-bottom:18px; }
+  .question-text{ font-size:1.15rem; margin-bottom:20px; }
+  .option{ padding:13px 16px; border:1px solid var(--border-strong); border-radius:10px; margin-bottom:10px; cursor:pointer; transition:.15s; }
+  .option:hover{ border-color:var(--gold); }
+  .option.selected{ background:rgba(232,184,75,.15); border-color:var(--gold); color:var(--gold-soft); }
+  .quiz-footer{ display:flex; justify-content:space-between; align-items:center; margin-top:22px; font-size:.85rem; color:var(--text-mute); }
+  .result-box{ background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:30px; text-align:center; display:none; box-shadow:var(--shadow-sm); }
+  .result-box.show{ display:block; }
+  .circular-progress{ width:150px; height:150px; border-radius:50%; margin:0 auto 18px; display:flex; align-items:center; justify-content:center;
+    background:conic-gradient(var(--gold) 0deg, var(--surface-2) 0deg); }
+  .circular-progress::before{ content:""; position:absolute; }
+  .progress-value{ width:118px; height:118px; border-radius:50%; background:var(--bg); display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-size:1.3rem; }
+  .buttons{ display:flex; gap:12px; justify-content:center; margin-top:14px; }
+  .home-content{ background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:34px; box-shadow:var(--shadow-sm); }
+  .popup-info{ position:fixed; inset:0; margin:auto; max-width:420px; height:fit-content; background:var(--surface); border:1px solid var(--border-strong);
+    border-radius:var(--radius); padding:30px; display:none; z-index:100; box-shadow:var(--shadow); }
+  .popup-info.show{ display:block; }
+  .popup-info .info{ display:block; margin:6px 0; color:var(--text-dim); font-size:.9rem; }
+  .btn-group{ display:flex; gap:12px; margin-top:20px; }
+  .progress-track{ height:6px; background:var(--surface-2); border-radius:999px; overflow:hidden; margin-bottom:20px; }
+  .progress-fill{ height:100%; width:10%; background:linear-gradient(90deg, var(--gold), var(--coral)); border-radius:999px; transition:width .35s ease; }
+  .option[role="radio"]{ display:block; width:100%; text-align:left; background:var(--surface); color:var(--text); font-size:.95rem; }
+  .option[aria-checked="true"]{ background:rgba(232,184,75,.15); border-color:var(--gold); color:var(--gold-soft); }
+  .question-fade{ animation:qfade .3s ease; }
+  @keyframes qfade{ from{ opacity:0; transform:translateY(6px);} to{ opacity:1; transform:translateY(0);} }
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<header>
+  <div class="nav container">
+    <a href="index.html" class="logo">
+      <img src="img/Logoimg.jpg" alt="ReelWave logo" class="pagelogo">
+      ReelWave
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar" id="primary-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="comments.html">Comments</a></li>
+      <li><a href="quiz.html" class="active">Quiz</a></li>
+      <li><a href="sitemap.html">Site Map</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+  </div>
+</header>
+<div class="nav-scrim" id="nav-scrim"></div>
+
+
+<main id="main" class="container" style="padding:56px 28px;">
+  <div class="quiz-wrap">
+    <section class="home reveal">
+      <div class="home-content">
+        <span class="eyebrow">10 questions</span>
+        <h1>Entertainment quiz</h1>
+        <p>Movies, characters, reality TV, comedy series and more — test your entertainment knowledge and check your score at the end.</p>
+        <button class="start-btn btn btn-primary">Start quiz</button>
+      </div>
+    </section>
+
+    <section class="quiz-section reveal">
+      <div class="quiz-box">
+        <div class="quiz-header">
+          <span>Entertainment</span>
+          <span class="header-score">Score: 0/10</span>
+        </div>
+        <div class="progress-track"><div class="progress-fill" style="width:10%"></div></div>
+        <h2 class="question-text">Question</h2>
+        <div class="option-list" role="radiogroup" aria-label="Answer options"></div>
+        <div class="quiz-footer">
+          <span class="question-total">1 of 10 Questions</span>
+          <button class="next-btn btn btn-primary">Next</button>
+        </div>
+      </div>
+
+      <div class="result-box">
+        <h2>Quiz results!</h2>
+        <div class="circular-progress">
+          <span class="progress-value">0%</span>
+        </div>
+        <span class="score-text">Your score 0 out of 10</span>
+        <div class="buttons">
+          <button class="tryAgain-btn btn btn-outline">Try again</button>
+          <button class="goHome-btn btn btn-primary">Back to home</button>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<div class="popup-info">
+  <h2>Quiz guide</h2>
+  <span class="info">1. The quiz contains only 10 questions.</span>
+  <span class="info">2. Unlimited attempts are possible.</span>
+  <span class="info">3. There's no time limit.</span>
+  <span class="info">4. You can check your results at the end.</span>
+  <div class="btn-group">
+    <button class="info-btn exit-btn btn btn-outline">Exit quiz</button>
+    <a href="#" class="info-btn continue-btn btn btn-primary">Continue</a>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-columns">
+    <div>
+      <div class="footer-brand-row"><img src="img/Logoimg.jpg" alt="ReelWave logo" loading="lazy" decoding="async"><span>ReelWave</span></div>
+      <p class="brand-blurb">One hub for movies, sport, music and games — a full-stack coursework site built and maintained by a four-person student team.</p>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="comments.html">Comments</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="sitemap.html">Site Map</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>More content</h5>
+      <ul>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="videogames.html">Video Games</a></li>
+        <li><a href="entertainment.html">Entertainment</a></li>
+        <li><a href="movies.html">Movies</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Page contact</h5>
+      <div class="developer-details">
+        <p>Developer: Tharindi Theshala</p>
+      <p><a href="mailto:tharindi.20223228@iit.ac.lk">tharindi.20223228@iit.ac.lk</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/tharindi-theshala-12291918b" target="_blank" rel="noopener">Tharindi Theshala</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>All rights reserved &copy; 2023 ReelWave</p>
+    <a href="#top" class="back-to-top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

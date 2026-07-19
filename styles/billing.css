@@ -1,0 +1,188 @@
+/*Google Font*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,200&display=swap');
+*{
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-transform: uppercase;
+  scroll-behavior: smooth;
+  transition: 0.2s all linear;
+  text-decoration: none;
+}
+:root{
+  --second-color:#c6943f;
+  --container-color:#1e1e2a;
+  --bg-color:#fff;
+  --text-color:#02ac70;
+  --main-color:#fd4646;
+}
+body{
+  background-image: url(../img/bill5.avif);
+  background-size: cover;
+  color: var(--second-color);
+}
+.star::after{
+  content: "*";
+  color: var(--main-color);
+  font-size: 20px;
+}
+.header{
+  background: url(../img/bill5.avif);
+  background-size: cover;
+  color: var(--second-color);
+}
+#down {
+  padding: 20px;
+  width: 700px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+  line-height: 80px;
+}
+#down .detail{
+  border-radius: 10px;
+  height: 50px;
+  width: 400px;
+  text-align: center;
+  display: block;
+}
+.main{
+  display: block;
+  padding-left: 25px;
+}
+.main .required{
+  border-radius: 10px;
+  width: 75%;
+  display: block;
+  height: 50px;
+}
+
+.btn{
+  display: block;
+  text-align: center;
+  margin-left: 60%;
+  margin-top: 20px;
+  width: 480px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.cust{
+  padding-top: 5%;
+}
+.container form{
+  padding: 20px;
+  width: 700px;
+  box-shadow: 0 5px 10px rgba (0,0,0,.1);
+}
+#close-cart , #cart{
+  padding-left: 98%;
+  font-size: 2rem;
+  color: var(--second-color);
+  cursor: pointer;
+}
+h1, h2 {
+  margin-bottom: 10px;
+}
+h2{
+  margin-top: 20px;
+}
+label {
+  display: inline-block;
+  width: 150px;
+}
+
+input[type="text"], input[type="email"], select {
+  width: 300px;
+  padding: 5px;
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: var(--text-color);
+  color: var(--bg-color);
+  border: none;
+  cursor: pointer;
+  border-radius: 25px;
+}
+
+button:hover {
+  background-color: var(--text-color);
+}
+
+#defaultAddress, #defaultCustomer {
+  margin-bottom: 10px;
+}
+
+footer {
+  background-color: var(--container-color);
+  color: var(--bg-color);
+  margin-top: 10px;
+}
+.developer-details{
+  display: flex;
+}
+.footer-logo img {
+  width: 150px;
+  border-radius: 10px;
+  margin-left: 10px;
+  margin-top: 8px;
+}
+
+.detail {
+  text-align: right;
+  margin-left: 60%;
+}
+
+.detail p {
+  font-size: 18px;
+}
+
+.detail a {
+  color: var(--bg-color);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.detail a:hover {
+  color: #e88a2a;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2%;
+}
+
+.footer-bottom p, .footer-bottom a {
+  color: var(--bg-color);
+  margin-bottom: 5px;
+}
+.detail{
+  padding-bottom: 15px;
+}
+.back-to-top {
+  background-color: var(--second-color);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+ }
+.back-to-top:hover {
+  background-color:#e88a2a;
+}
+.num{
+  margin-right: 22px;
+  margin-top: 11px;
+  margin-bottom: 11px;
+
+}
+.email{
+  margin-right: -10px;
+  margin-top:  11px;
+  margin-bottom: 11px;
+}
+.link{
+  margin-right: -20px;
+  margin-bottom: 11px;
+}

@@ -1,0 +1,46 @@
+*{
+    font-family:sans-serif ;
+}
+
+.pageEditor{
+    text-align: center;
+    color:black;
+    background: lightblue;
+    border-radius: 20px;
+    height: 1000px;
+    width: 1250px;
+    margin: 30px auto; 
+}
+.pageEditor h2{
+    padding-top: 20px;
+    font-size: 30px;
+}
+.ruler{
+    border: 1px solid grey;
+}
+.info{
+    background: rgb(248, 179, 189);
+    padding-top: 2px;
+    padding-bottom: 2px;
+    font-size: 18px;
+    color: #000119;
+}
+.text{
+    font-size: 18px;
+    text-align: center;
+}
+.links{
+    font-size: 18px;
+    font-weight: bold;
+}
+.footer{
+    align-items: baseline;
+    background: rgb(245, 245, 166);
+    padding-top: 30px;
+    padding-bottom: 20px;
+}
+.logo{
+    height: 80px;
+    width: 100px;
+    padding-top: 10px;
+}

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="theme-color" content="#120f1e">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Site Map — ReelWave</title>
+<meta name="description" content="A visual map of every page on ReelWave.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="https://api.iconify.design/mdi:ticket-confirmation.svg?color=%23e8b84b">
+<style>
+  .map-card{ background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:30px; box-shadow:var(--shadow-sm); overflow-x:auto; }
+  .map-card svg text{ font-family:var(--font-mono); font-size:13px; fill:#1a1428; }
+  .map-card svg circle{ transition:.2s; }
+  .map-card a:hover circle{ filter:brightness(1.12); }
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<header>
+  <div class="nav container">
+    <a href="index.html" class="logo">
+      <img src="Student04Photos/logo.jpeg" alt="ReelWave logo" class="pagelogo">
+      ReelWave
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar" id="primary-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="comments.html">Comments</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="sitemap.html" class="active">Site Map</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+  </div>
+</header>
+<div class="nav-scrim" id="nav-scrim"></div>
+
+
+<section id="main" class="container">
+  <div class="section-head reveal">
+    <span class="eyebrow">Find your way</span>
+    <h1 class="section-title">Site map</h1>
+    <p>A quick visual map of every page on ReelWave — click any node to jump straight there.</p>
+  </div>
+
+  <div class="map-card reveal">
+    <svg viewBox="0 0 900 340" width="100%" style="min-width:760px;">
+      <polyline points="450,80 450,150 190,150 190,220 320,220 320,150 450,150 450,220 580,220 580,150 450,150 450,220 710,220"
+        style="fill:none;stroke:var(--border-strong);stroke-width:3"></polyline>
+
+      <a href="index.html">
+        <circle cx="450" cy="80" r="46" fill="#e8b84b" stroke="#120f1e" stroke-width="3"></circle>
+        <text x="450" y="85" text-anchor="middle">Home</text>
+      </a>
+      <a href="about.html">
+        <circle cx="60" cy="220" r="46" fill="#e2574c" stroke="#120f1e" stroke-width="3"></circle>
+        <text x="60" y="225" text-anchor="middle">About</text>
+      </a>
+      <a href="shop.html">
+        <circle cx="190" cy="220" r="46" fill="#e2574c" stroke="#120f1e" stroke-width="3"></circle>
+        <text x="190" y="225" text-anchor="middle">Shop</text>
+      </a>
+      <a href="comments.html">
+        <circle cx="320" cy="220" r="46" fill="#e2574c" stroke="#120f1e" stroke-width="3"></circle>
+        <text x="320" y="225" text-anchor="middle">Comments</text>
+      </a>
+      <a href="sitemap.html">
+        <circle cx="450" cy="220" r="46" fill="#46b8a6" stroke="#120f1e" stroke-width="3"></circle>
+        <text x="450" y="225" text-anchor="middle">Sitemap</text>
+      </a>
+      <a href="gallery.html">
+        <circle cx="580" cy="220" r="46" fill="#e2574c" stroke="#120f1e" stroke-width="3"></circle>
+        <text x="580" y="225" text-anchor="middle">Gallery</text>
+      </a>
+      <a href="quiz.html">
+        <circle cx="710" cy="220" r="46" fill="#e2574c" stroke="#120f1e" stroke-width="3"></circle>
+        <text x="710" y="225" text-anchor="middle">Quiz</text>
+      </a>
+    </svg>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-columns">
+    <div>
+      <div class="footer-brand-row"><img src="Student04Photos/logo.jpeg" alt="ReelWave logo" loading="lazy" decoding="async"><span>ReelWave</span></div>
+      <p class="brand-blurb">One hub for movies, sport, music and games — a full-stack coursework site built and maintained by a four-person student team.</p>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="comments.html">Comments</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="sitemap.html">Site Map</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>More content</h5>
+      <ul>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="videogames.html">Video Games</a></li>
+        <li><a href="entertainment.html">Entertainment</a></li>
+        <li><a href="movies.html">Movies</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Page contact</h5>
+      <div class="developer-details">
+        <p>Developer: <a href="editor-hasith.html">Hasith Vikasitha</a></p>
+      <p>Mobile: +94 71 907 5527</p>
+      <p><a href="mailto:hasith.20223265@iit.ac.lk">hasith.20223265@iit.ac.lk</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/hasithvikasitha" target="_blank" rel="noopener">Hasith Vikasitha</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>All rights reserved &copy; 2023 ReelWave</p>
+    <a href="#top" class="back-to-top">Back to top ↑</a>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

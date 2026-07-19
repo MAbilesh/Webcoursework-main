@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="theme-color" content="#120f1e">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop — ReelWave</title>
+<meta name="description" content="Shop official merch across movies, music, sport and books — add to cart and check out on ReelWave.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="https://api.iconify.design/mdi:ticket-confirmation.svg?color=%23e8b84b">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<header>
+  <div class="nav container">
+    <a href="index.html" class="logo">
+      <img src="img/Logoimg.jpg" alt="ReelWave logo" class="pagelogo">
+      ReelWave
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar" id="primary-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html" class="active">Shop</a></li>
+      <li><a href="comments.html">Comments</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="sitemap.html">Site Map</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+    <i class='cart-icon-btn' id="cart-icon" data-quantity="0" style="font-family:var(--font-mono); border:1px solid var(--border-strong); padding:8px 12px; border-radius:999px;">🛍 Cart</i>
+  </div>
+  <div class="cart">
+    <button class="cart-close" id="close-cart">&times;</button>
+    <h2 class="cart-title">Your Cart</h2>
+    <div class="cart-content"></div>
+    <div class="total">
+      <div class="total-title">Total</div>
+      <div class="total-price">$0</div>
+    </div>
+    <button type="button" class="btn btn-primary" id="pay-now" style="width:100%; margin-top:14px;">Pay now</button>
+  </div>
+</header>
+<div class="nav-scrim" id="nav-scrim"></div>
+
+
+<section id="main" class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Offer zone</span>
+      <h1>Everything entertainment, all in one cart.</h1>
+      <p class="lead">Gear, films, music and books picked by the ReelWave team. Add at least three items to unlock checkout.</p>
+      <a href="#products" class="btn btn-primary">Shop now</a>
+    </div>
+    <div class="hero-media reveal">
+      <img src="img/home.jpg" alt="Shop display" fetchpriority="high">
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <div class="section-head reveal">
+    <span class="eyebrow">Catalogue</span>
+    <h2 class="section-title" id="products">Shop products</h2>
+  </div>
+  <div class="shop-content" id="shop-grid"></div>
+</section>
+
+<footer>
+  <div class="footer-columns">
+    <div>
+      <div class="footer-brand-row"><img src="img/Logoimg.jpg" alt="ReelWave logo" loading="lazy" decoding="async"><span>ReelWave</span></div>
+      <p class="brand-blurb">One hub for movies, sport, music and games — a full-stack coursework site built and maintained by a four-person student team.</p>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="comments.html">Comments</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="sitemap.html">Site Map</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>More content</h5>
+      <ul>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="videogames.html">Video Games</a></li>
+        <li><a href="entertainment.html">Entertainment</a></li>
+        <li><a href="movies.html">Movies</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Page contact</h5>
+      <div class="developer-details">
+        <p>Developer: <a href="editor-abilesh.html">Page Editor</a></p>
+      <p>Mobile: +94 76 053 0082</p>
+      <p><a href="mailto:abilesh.20222434@iit.ac.lk">abilesh.20222434@iit.ac.lk</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/abilesh-mahendra-bb9296217" target="_blank" rel="noopener">Abilesh Mahendra</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>All rights reserved &copy; 2023 ReelWave</p>
+    <a href="#top" class="back-to-top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script>
+  const products = [
+    ["Kookaburra Cricket Bat", 200, "img/Pimg1.jpg"],
+    ["Never Be Alone — Vinyl", 60, "img/Pimg2.jpg"],
+    ["Batman vs Superman — Blu-ray", 40, "img/Pimg3.jpg"],
+    ["Joker — Blu-ray", 30, "img/Pimg4.jpg"],
+    ["GM ICON DXM 606 Bat", 150, "img/Pimg5.jpg"],
+    ["Wild Forest — Album", 45, "img/Pimg6.jpg"],
+    ["Avengers: Infinity War — Blu-ray", 50, "img/Pimg7.jpg"],
+    ["Britannica Encyclopedia Set", 50, "img/Pimg8.jpg"],
+    ["Cricket Red &amp; White Ball Set", 30, "img/Pimg9.jpg"],
+    ["I Feel It Coming — Vinyl", 15, "img/Pimg10.jpg"],
+    ["Fast X — Blu-ray", 26, "img/Pimg11.jpg"],
+    ["Music Fest 2023 — Ticket", 25, "img/Pimg12.jpg"]
+  ];
+  const grid = document.getElementById('shop-grid');
+  grid.innerHTML = products.map(([title, price, imgPath]) => `
+    <div class="product-box reveal">
+      <img src="${imgPath}" alt="${title}" class="product-img" loading="lazy" decoding="async">
+      <h2 class="product-title">${title}</h2>
+      <div class="ticket-row">
+        <span class="price">$${price.toFixed(2)}</span>
+        <button class="add-cart" aria-label="Add ${title} to cart">＋</button>
+      </div>
+    </div>`).join('');
+  // note: main.js's scrollReveal() runs after this script and will already
+  // pick up these .reveal cards since they exist in the DOM by then —
+  // no separate observer needed here.
+</script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="theme-color" content="#120f1e">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Billing — ReelWave</title>
+<meta name="description" content="Secure checkout — confirm your shipping address, customer details and payment on ReelWave.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="https://api.iconify.design/mdi:ticket-confirmation.svg?color=%23e8b84b">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<header>
+  <div class="nav container">
+    <a href="index.html" class="logo">
+      <img src="img/Logoimg.jpg" alt="ReelWave logo" class="pagelogo">
+      ReelWave
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar" id="primary-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html" class="active">Shop</a></li>
+      <li><a href="comments.html">Comments</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="sitemap.html">Site Map</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+  </div>
+</header>
+<div class="nav-scrim" id="nav-scrim"></div>
+
+
+<section id="main" class="hero" style="padding-bottom:0;">
+  <div class="container">
+    <span class="eyebrow">Checkout</span>
+    <h1>Billing</h1>
+    <p class="lead">Total amount due: <strong style="color:var(--gold); font-family:var(--font-mono);" id="totalAmount">$0</strong></p>
+  </div>
+</section>
+
+<section class="container">
+  <div class="grid-2">
+    <div class="card reveal">
+      <h2>Shipping address</h2>
+      <p id="defaultAddress">123 Main St, City, State, 12345, Country</p>
+      <button id="editAddressBtn" class="btn btn-outline">Edit address details</button>
+      <form id="addressForm" style="display:none; margin-top:18px;">
+        <label class="star" for="address1">Address 1</label>
+        <input type="text" id="address1" required>
+        <label for="address2">Address 2</label>
+        <input type="text" id="address2">
+        <label for="address3">Address 3</label>
+        <input type="text" id="address3">
+        <label class="star" for="town">Town</label>
+        <input type="text" id="town" required>
+        <label class="star" for="region">Region</label>
+        <input type="text" id="region" required>
+        <label class="star" for="zipcode">Zip code</label>
+        <input type="text" id="zipcode" maxlength="5" pattern="\d{5}" required>
+        <label class="star" for="country">Country</label>
+        <select id="country" required>
+          <option value="" selected>Select a country</option>
+          <option>USA</option><option>Canada</option><option>Sri Lanka</option>
+          <option>India</option><option>Australia</option><option>Dubai</option>
+          <option>Italy</option><option>China</option><option>Japan</option><option>New Zealand</option>
+        </select>
+        <button type="submit" class="btn btn-primary" style="margin-top:16px;">Confirm</button>
+      </form>
+    </div>
+
+    <div class="card reveal">
+      <h2>Customer details</h2>
+      <p id="defaultCustomer">John Doe · 1234567890 · john@example.com</p>
+      <button id="editCustomerBtn" class="btn btn-outline">Edit customer details</button>
+      <form id="customerForm" style="display:none; margin-top:18px;">
+        <label class="star" for="customerName">Name</label>
+        <input type="text" id="customerName" required>
+        <label class="star" for="phoneNumber">Phone number</label>
+        <input type="tel" id="phoneNumber" maxlength="10">
+        <label class="star" for="email">Email address</label>
+        <input type="email" id="email" required>
+        <button type="submit" class="btn btn-primary" style="margin-top:16px;">Confirm</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="card reveal" style="margin-top:24px;">
+    <h2 class="title">Payment</h2>
+    <form id="Payment">
+      <label>Cards accepted</label>
+      <div style="display:flex; gap:10px; margin-bottom:6px;">
+        <span class="pill">VISA</span><span class="pill">MASTERCARD</span><span class="pill">AMEX</span>
+      </div>
+      <div class="grid-2">
+        <div>
+          <label class="star" for="nameoncard">Name on card</label>
+          <input type="text" id="nameoncard" placeholder="Jude Fernando" class="detail" required>
+        </div>
+        <div>
+          <label class="star" for="number">Card number</label>
+          <input type="text" id="number" class="detail" maxlength="16" placeholder="1111-2222-3333-4444" required>
+        </div>
+        <div>
+          <label class="star" for="month">Expiry month</label>
+          <input type="number" id="month" min="1" max="12" class="detail" placeholder="04" required>
+        </div>
+        <div>
+          <label class="star" for="year">Expiry year</label>
+          <input type="number" id="year" min="2024" max="2100" class="detail" placeholder="2027" required>
+        </div>
+        <div>
+          <label class="star" for="cvv">CVV</label>
+          <input type="number" id="cvv" placeholder="123" class="detail" required>
+        </div>
+      </div>
+    </form>
+    <button class="btn btn-coral" id="proceedPaymentBtn" style="margin-top:22px;">Proceed to payment</button>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-columns">
+    <div>
+      <div class="footer-brand-row"><img src="img/Logoimg.jpg" alt="ReelWave logo" loading="lazy" decoding="async"><span>ReelWave</span></div>
+      <p class="brand-blurb">One hub for movies, sport, music and games — a full-stack coursework site built and maintained by a four-person student team.</p>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="comments.html">Comments</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="sitemap.html">Site Map</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>More content</h5>
+      <ul>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="videogames.html">Video Games</a></li>
+        <li><a href="entertainment.html">Entertainment</a></li>
+        <li><a href="movies.html">Movies</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Page contact</h5>
+      <div class="developer-details">
+        <p>Developer: <a href="editor-abilesh.html">Page Editor</a></p>
+      <p>Mobile: +94 76 053 0082</p>
+      <p><a href="mailto:abilesh.20222434@iit.ac.lk">abilesh.20222434@iit.ac.lk</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/abilesh-mahendra-bb9296217" target="_blank" rel="noopener">Abilesh Mahendra</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>All rights reserved &copy; 2023 ReelWave</p>
+    <a href="#top" class="back-to-top">Back to top ↑</a>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

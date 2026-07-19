@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="theme-color" content="#120f1e">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Books — ReelWave</title>
+<meta name="description" content="A look at fiction, non-fiction, reference and children's books, curated by the ReelWave team.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="https://api.iconify.design/mdi:ticket-confirmation.svg?color=%23e8b84b">
+<style>
+  .book-row{ display:grid; grid-template-columns:340px 1fr; gap:36px; align-items:center; padding:44px 0; border-bottom:1px solid var(--border); }
+  .book-row:last-child{ border-bottom:none; }
+  .book-row img{ border-radius:var(--radius); box-shadow:var(--shadow-sm); border:1px solid var(--border); }
+  .book-row:nth-child(even){ direction:rtl; }
+  .book-row:nth-child(even) > *{ direction:ltr; }
+  @media(max-width:800px){ .book-row{ grid-template-columns:1fr; } .book-row:nth-child(even){ direction:ltr; } }
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<header>
+  <div class="nav container">
+    <a href="index.html" class="logo">
+      <img src="image/logoimg.jpeg" alt="ReelWave logo" class="pagelogo">
+      ReelWave
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar" id="primary-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="comments.html">Comments</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="sitemap.html">Site Map</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+  </div>
+</header>
+<div class="nav-scrim" id="nav-scrim"></div>
+
+
+<section id="main" class="hero" style="padding-bottom:20px;">
+  <div class="container">
+    <span class="eyebrow">Additional content</span>
+    <h1>Books</h1>
+    <p class="lead">Printed or digital, books have carried human ideas for centuries — from handwritten manuscripts to today's e-books and audiobooks. Here's a look at four kinds worth knowing.</p>
+    <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:18px;">
+      <a href="#fiction" class="pill">Fiction</a>
+      <a href="#non-fiction" class="pill">Non-fiction</a>
+      <a href="#reference" class="pill">Reference</a>
+      <a href="#children" class="pill">Children's</a>
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <div class="book-row reveal" id="fiction">
+    <img src="image/fictionimg.webp" alt="Fiction books" loading="lazy" decoding="async">
+    <div>
+      <h2>Fiction</h2>
+      <p>Fiction invents characters, settings and events entirely from imagination rather than real life. It spans novels, short stories and poetry — novels in particular can stretch across chapters and genres, from romance and mystery to science fiction and historical drama.</p>
+    </div>
+  </div>
+  <div class="book-row reveal" id="non-fiction">
+    <img src="image/nonfictionimge.jpg" alt="Non-fiction books" loading="lazy" decoding="async">
+    <div>
+      <h2>Non-fiction</h2>
+      <p>Non-fiction covers real events, people and information — biographies, histories, scientific texts and more. Biographies trace a person's achievements and struggles; history books explore the past for general or academic readers; scientific texts explain the natural world across fields like biology, chemistry and physics.</p>
+    </div>
+  </div>
+  <div class="book-row reveal" id="reference">
+    <img src="image/referenceimg.jpg" alt="Reference books" loading="lazy" decoding="async">
+    <div>
+      <h2>Reference books</h2>
+      <p>Reference books — dictionaries, encyclopedias, guidebooks, handbooks and almanacs — offer quick, reliable access to specific information, whether for research, education or personal curiosity.</p>
+    </div>
+  </div>
+  <div class="book-row reveal" id="children">
+    <img src="image/childrenimge.jpg" alt="Children's books" loading="lazy" decoding="async">
+    <div>
+      <h2>Children's books</h2>
+      <p>From picture books to early readers and chapter books, children's titles help young readers build literacy, learn about the world, and spark their imagination — designed to be engaging and memorable at every age.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-columns">
+    <div>
+      <div class="footer-brand-row"><img src="image/logoimg.jpeg" alt="ReelWave logo" loading="lazy" decoding="async"><span>ReelWave</span></div>
+      <p class="brand-blurb">One hub for movies, sport, music and games — a full-stack coursework site built and maintained by a four-person student team.</p>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="comments.html">Comments</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="sitemap.html">Site Map</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>More content</h5>
+      <ul>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="videogames.html">Video Games</a></li>
+        <li><a href="entertainment.html">Entertainment</a></li>
+        <li><a href="movies.html">Movies</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Page contact</h5>
+      <div class="developer-details">
+        <p>Developer details: <a href="editor-sandali.html">Page Editor</a></p>
+      <p>Mobile: +94 70 395 9156</p>
+      <p><a href="mailto:sandali.20223289@iit.ac.lk">sandali.20223289@iit.ac.lk</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/sandalivithanage" target="_blank" rel="noopener">Sandali Vithanage</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>All rights reserved &copy; 2023 ReelWave</p>
+    <a href="#top" class="back-to-top">Back to top ↑</a>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

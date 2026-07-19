@@ -1,0 +1,282 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,200&display=swap');
+
+*{
+  font-family: 'Poppins', sans-serif;
+}
+body {
+    margin: 20px;
+  }
+
+  nav {
+    display: inline;
+    justify-content: center;
+    box-shadow: #eaf4fb;
+    border-radius: 10px;
+    background-color: #eaf4fb;
+  }
+  .navbar{
+    display: flex;
+    list-style: none;
+  }
+  li{
+    border-style: none;
+  }
+  .navbar a{
+    padding: 50px 20px;
+    color: #c6943f;
+    font-size: 1rem;
+    text-transform: uppercase;
+    font-weight: 500;
+    text-decoration: none;
+    margin-left: 70px;
+    margin-top: 20px;
+  }
+  .navbar a:hover{
+    border-radius: 0.2rem;
+    transition: 0.2s all linear;
+    background-color: #c6b18e;
+  }
+  .nav{
+    display: flex;
+    padding-left: 50px;
+    padding-top: 15px;
+  }
+
+  .pagelogo{
+    width: 100px;
+  }
+
+  .section {
+    margin-bottom: 30px;
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #333;
+    display: flex;
+    align-items: center;
+  }
+  
+  h2::before {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #ccc;
+    margin-right: 10px;
+  }
+  
+  h2::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: #ccc;
+    margin-left: 10px;
+  }
+  
+  /* Movies & TV shows section */
+  #movies {
+    background-color: #fff3f5;
+    border-color: #ffaec0;
+  }
+  
+  /* Books section */
+  #books {
+    background-color: #f1f8ff;
+    border-color: #99c2ff;
+  }
+  
+  /* Video games section */
+  #video-games {
+    background-color: #f4f7fc;
+    border-color: #b7c7f9;
+  }
+  
+  /* Music section */
+  #music {
+    background-color: #f9f9f9;
+    border-color: #cccccc;
+  }
+  
+  .image-container {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .image-item {
+    position: relative;
+    overflow: hidden;   /*https://www.w3schools.com/css/css_overflow.asp for hide without hovering*/ 
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s; /*https://www.w3schools.com/css/css3_transitions.asp  to transform smoothly*/
+  }
+  
+  .image-item img {
+    width: 150px;
+    height: 150px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  .image-item:hover {
+    transform: scale(1.05); /* Slightly increase the scale on hover */
+  }
+  
+  .tooltip {    /* https://www.w3schools.com/css/css_tooltip.asp */
+    position: absolute;
+    top: -150px;
+    left: 50%;
+    transform: translateX(-50%); /*https://developer.mozilla.org/en-US/docs/Web/CSS/transform-function/translateX */
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    border-radius: 5px;
+    padding: 10px;
+    opacity: 0;
+    transform: scale(0);
+    visibility: hidden;
+    width: 200px;
+    transition: opacity 0.2s, visibility 0.2s;
+  }
+  
+  .image-item:hover .tooltip {
+    top: -170px;
+    opacity: 1;
+    visibility: visible;
+  }
+  footer {
+    background-color: #39393a93;
+    color: #f7efef;
+    padding: 20px 0;
+    text-align: center;
+  }
+  
+  .footer-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;  
+  }
+  
+  .footer-logo img {
+    height: 150px; 
+    width: auto;
+    margin-left: 400px;
+    border-radius: 10px;
+  }
+  
+  .developer-details {
+    text-align: right;
+  }
+  
+  .developer-details p {
+    margin-bottom: 5px;
+    font-size: 16px;
+    padding-right: 400px;
+  }
+  
+  .developer-details a {
+    color: #f7efef;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .developer-details a:hover {
+    color: #e88a2a;
+  }
+  
+  .footer-bottom {
+    margin-top: 20px;
+    text-align: center;
+  }
+  
+  .footer-bottom p, .footer-bottom a {
+    color: #f7efef;
+    margin-bottom: 5px;
+  }
+  
+  .back-to-top {
+    text-decoration: none;
+    background-color: #c6943f;
+    color: #f7efef;
+    padding: 8px 16px;
+    border-radius: 4px;
+  }
+  
+  .back-to-top:hover {
+    background-color: #e88a2a;
+  }
+
+body.light-mode {
+    background-color: #ffffff;
+    color: #000000;
+  }
+  
+  body.dark-mode {
+    background-color: #1a1a1a;
+    color: #ffffff;
+  }
+  
+  body.little-dark-mode {
+    background-color: #4f6bab;
+    color: #ffffff;
+  }
+  body.dark-mode h2 {
+    color: white;
+  }
+  body.little-dark-mode h2 {
+    color: white;
+  }
+  body.dark-mode #movies,
+  body.dark-mode #books,
+  body.dark-mode #video-games,
+  body.dark-mode #music{
+    background-color: #222222;
+  }
+  
+  body.little-dark-mode #movies,
+  body.little-dark-mode #books,
+  body.little-dark-mode #video-games,
+  body.little-dark-mode #music {
+    background-color: #334671;
+  }
+  
+  body.dark-mode footer,
+  body.little-dark-mode footer {
+    background-color: #333333;
+  }
+  button {
+    background-color: #5f5f5f;
+    color: #ffffff;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin: 5px;
+    transition: background-color 0.3s;
+  }
+  
+  button:hover {
+    background-color: #0056b3;
+    transform: scale(1.10);
+  }
+  
+  /* Styles for the color scheme buttons container */
+  .color-scheme-buttons {
+    display: flex;
+    justify-content: right;
+    margin-top: 10px;
+  }
+  
+  /* Styles for the font size buttons container */
+  .font-size-buttons {
+    display: flex;
+    justify-content: right;
+    margin-bottom: 10px;
+  }

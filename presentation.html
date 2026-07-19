@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="theme-color" content="#120f1e">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReelWave</title>
+<meta name="description" content="ReelWave — an entertainment hub built by a four-person student team.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="https://api.iconify.design/mdi:ticket-confirmation.svg?color=%23e8b84b">
+<meta http-equiv="refresh" content="4; url=index.html">
+<style>
+  body{ min-height:100vh; display:flex; align-items:center; justify-content:center; flex-direction:column; text-align:center; }
+  .title{ font-family:var(--font-display); font-size:clamp(2.4rem,8vw,5rem); letter-spacing:.04em; margin:0; display:flex; gap:2px; flex-wrap:wrap; justify-content:center; }
+  .title span{ background:linear-gradient(135deg, var(--gold), var(--coral)); -webkit-background-clip:text; background-clip:text; color:transparent;
+    animation:rise .6s both; }
+  .title span:nth-child(odd){ animation-delay:.05s; }
+  @keyframes rise{ from{ opacity:0; transform:translateY(14px);} to{ opacity:1; transform:translateY(0);} }
+  #names{ margin-top:34px; font-family:var(--font-mono); color:var(--text-dim); }
+  #names ol{ display:flex; gap:22px; flex-wrap:wrap; justify-content:center; }
+  #names li{ list-style:none; padding:8px 18px; border:1px solid var(--border-strong); border-radius:999px; }
+  .redirect-note{ margin-top:40px; color:var(--text-mute); font-size:.85rem; }
+</style>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+<h1 class="title">
+    <span>E</span><span>N</span><span>T</span><span>E</span><span>R</span><span>T</span><span>A</span><span>I</span><span>N</span><span>M</span><span>E</span><span>N</span><span>T</span>
+  </h1>
+  <div id="names">
+    <ol>
+      <li>Abilesh</li>
+      <li>Tharindi</li>
+      <li>Sandali</li>
+      <li>Hasith</li>
+    </ol>
+  </div>
+  <p class="redirect-note">Taking you to the home page…</p>
+</body>
+</html>

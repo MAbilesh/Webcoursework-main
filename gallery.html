@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="theme-color" content="#120f1e">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery — ReelWave</title>
+<meta name="description" content="Browse movies, books, video games and music picks with adjustable themes and text size.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="https://api.iconify.design/mdi:ticket-confirmation.svg?color=%23e8b84b">
+<style>
+  .toolbar{ display:flex; gap:24px; flex-wrap:wrap; align-items:center; justify-content:space-between;
+    background:var(--surface); border:1px solid var(--border); border-radius:999px; padding:10px 22px; margin-bottom:36px; }
+  .toolbar .group{ display:flex; gap:8px; align-items:center; }
+  .toolbar button{ background:var(--surface-2); border:1px solid var(--border-strong); border-radius:999px;
+    width:36px; height:36px; color:var(--text); }
+  .toolbar button:hover{ border-color:var(--gold); }
+  .toolbar span.label{ font-family:var(--font-mono); font-size:.72rem; text-transform:uppercase; letter-spacing:.1em; color:var(--text-mute); margin-right:6px; }
+  #content{ transition:.3s; border-radius:var(--radius); }
+  .jump-nav{ display:flex; gap:10px; flex-wrap:wrap; margin-bottom:36px; }
+  .image-container{ display:grid; grid-template-columns:repeat(2,1fr); gap:24px; margin-bottom:56px; }
+  .image-item{ background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow-sm); }
+  .image-item img{ width:100%; height:220px; object-fit:cover; }
+  .image-item .details{ padding:20px 22px 24px; }
+  .image-item h3{ color:var(--gold-soft); font-size:1.15rem; }
+  .image-item p{ font-size:.88rem; max-height:6.2em; overflow:hidden; }
+  .section > h2{ margin-bottom:20px; }
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<header>
+  <div class="nav container">
+    <a href="index.html" class="logo">
+      <img src="Student04Photos/logo.jpeg" alt="ReelWave logo" class="pagelogo">
+      ReelWave
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar" id="primary-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="comments.html">Comments</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="sitemap.html">Site Map</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+  </div>
+</header>
+<div class="nav-scrim" id="nav-scrim"></div>
+
+
+<section id="main" class="container">
+  <div class="section-head reveal">
+    <span class="eyebrow">Browse by mood</span>
+    <h1 class="section-title">Gallery</h1>
+    <p>Movies, books, games and music our team loves — switch the theme or text size to read it your way.</p>
+  </div>
+
+  <div class="toolbar">
+    <div class="group"><span class="label">Theme</span>
+      <button id="light-mode-btn" title="Light">⚪</button>
+      <button id="dark-mode-btn" title="Dark">⚫</button>
+      <button id="little-dark-mode-btn" title="Twilight">🔵</button>
+    </div>
+    <div class="group"><span class="label">Text size</span>
+      <button id="decrease-font-btn" style="font-size:.75rem;">A</button>
+      <button id="default-font-btn">A</button>
+      <button id="increase-font-btn" style="font-size:1.15rem;">A</button>
+    </div>
+  </div>
+
+  <div class="jump-nav">
+    <a href="#movies" class="pill">Movies &amp; TV</a>
+    <a href="#books" class="pill">Books</a>
+    <a href="#video-games" class="pill">Video games</a>
+    <a href="#music" class="pill">Music</a>
+  </div>
+
+  <div id="content">
+    <div class="section" id="movies">
+      <h2>Movies &amp; TV shows</h2>
+      <div class="image-container">
+        <div class="image-item reveal"><img src="Student04Photos/movie1.jpeg" alt="Avatar" loading="lazy" decoding="async"><div class="details"><h3>Avatar</h3><p>James Cameron's 2009 epic transports Jake Sully to the lush, alien world of Pandora, where the Na'vi culture pulls him away from a mining corporation's agenda.</p></div></div>
+        <div class="image-item reveal"><img src="Student04Photos/movie2.jpeg" alt="Fast & Furious" loading="lazy" decoding="async"><div class="details"><h3>Fast &amp; Furious</h3><p>A tight-knit crew of street racers is pulled into heists and espionage across a franchise famous for its stunts and camaraderie.</p></div></div>
+        <div class="image-item reveal"><img src="Student04Photos/movie3.jpeg" alt="Titanic" loading="lazy" decoding="async"><div class="details"><h3>Titanic</h3><p>James Cameron's 1997 classic follows Jack and Rose's romance aboard the doomed ship, blending spectacle with heartbreak.</p></div></div>
+        <div class="image-item reveal"><img src="Student04Photos/movie4.jpeg" alt="Top Gun" loading="lazy" decoding="async"><div class="details"><h3>Top Gun</h3><p>Tom Cruise's Maverick returns across two generations of naval aviators in a franchise defined by jaw-dropping aerial sequences.</p></div></div>
+      </div>
+    </div>
+
+    <div class="section" id="books">
+      <h2>Books</h2>
+      <div class="image-container">
+        <div class="image-item reveal"><img src="Student04Photos/book1.jpeg" alt="Harry Potter" loading="lazy" decoding="async"><div class="details"><h3>Harry Potter</h3><p>J.K. Rowling's seven-book saga follows Harry, Hermione and Ron through Hogwarts as they face the rise of Voldemort.</p></div></div>
+        <div class="image-item reveal"><img src="Student04Photos/book2.jpeg" alt="Twilight" loading="lazy" decoding="async"><div class="details"><h3>Twilight</h3><p>Stephenie Meyer's four-book series follows Bella Swan's romance with vampire Edward Cullen in rainy Forks, Washington.</p></div></div>
+        <div class="image-item reveal"><img src="Student04Photos/book3.jpeg" alt="The Great Gatsby" loading="lazy" decoding="async"><div class="details"><h3>The Great Gatsby</h3><p>F. Scott Fitzgerald's 1925 classic explores wealth, longing and the American Dream through the eyes of Nick Carraway.</p></div></div>
+        <div class="image-item reveal"><img src="Student04Photos/book4.jpeg" alt="Romeo and Juliet" loading="lazy" decoding="async"><div class="details"><h3>Romeo &amp; Juliet</h3><p>Shakespeare's tragedy of two star-crossed lovers from feuding families remains one of literature's most enduring stories.</p></div></div>
+      </div>
+    </div>
+
+    <div class="section" id="video-games">
+      <h2>Video games</h2>
+      <div class="image-container">
+        <div class="image-item reveal"><img src="Student04Photos/game1.jpeg" alt="GTA V" loading="lazy" decoding="async"><div class="details"><h3>GTA V</h3><p>Rockstar's open-world classic follows three protagonists through the crime-ridden city of Los Santos.</p></div></div>
+        <div class="image-item reveal"><img src="Student04Photos/game2.jpeg" alt="Call of Duty Modern Warfare" loading="lazy" decoding="async"><div class="details"><h3>COD: Modern Warfare</h3><p>Infinity Ward's gritty reboot delivers a cinematic campaign alongside deep, competitive multiplayer.</p></div></div>
+        <div class="image-item reveal"><img src="Student04Photos/game3.jpeg" alt="NFS Most Wanted" loading="lazy" decoding="async"><div class="details"><h3>NFS: Most Wanted</h3><p>Criterion's open-world racer sends players through Fairhaven City chasing the title of most wanted street racer.</p></div></div>
+        <div class="image-item reveal"><img src="Student04Photos/game4.jpeg" alt="Minecraft" loading="lazy" decoding="async"><div class="details"><h3>Minecraft</h3><p>Mojang's sandbox lets players build, mine and explore an endless procedurally generated blocky world.</p></div></div>
+      </div>
+    </div>
+
+    <div class="section" id="music">
+      <h2>Music</h2>
+      <div class="image-container">
+        <div class="image-item reveal"><img src="Student04Photos/music1.jpeg" alt="One Direction" loading="lazy" decoding="async"><div class="details"><h3>One Direction</h3><p>Formed on The X Factor in 2010, this British-Irish boy band became one of the best-selling groups in history.</p></div></div>
+        <div class="image-item reveal"><img src="Student04Photos/music2.jpeg" alt="The Weeknd" loading="lazy" decoding="async"><div class="details"><h3>The Weeknd</h3><p>Abel Tesfaye's falsetto and dark, atmospheric R&amp;B sound have made him one of music's most influential artists.</p></div></div>
+        <div class="image-item reveal"><img src="Student04Photos/music3.jpeg" alt="Taylor Swift" loading="lazy" decoding="async"><div class="details"><h3>Taylor Swift</h3><p>Known for heartfelt storytelling, Swift is one of the best-selling artists of all time across pop and country.</p></div></div>
+        <div class="image-item reveal"><img src="Student04Photos/music4.jpeg" alt="Justin Bieber" loading="lazy" decoding="async"><div class="details"><h3>Justin Bieber</h3><p>Discovered on YouTube as a teenager, Bieber became a global pop icon with a string of chart-topping singles.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-columns">
+    <div>
+      <div class="footer-brand-row"><img src="Student04Photos/logo.jpeg" alt="ReelWave logo" loading="lazy" decoding="async"><span>ReelWave</span></div>
+      <p class="brand-blurb">One hub for movies, sport, music and games — a full-stack coursework site built and maintained by a four-person student team.</p>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="comments.html">Comments</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="sitemap.html">Site Map</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>More content</h5>
+      <ul>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="videogames.html">Video Games</a></li>
+        <li><a href="entertainment.html">Entertainment</a></li>
+        <li><a href="movies.html">Movies</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Page contact</h5>
+      <div class="developer-details">
+        <p>Developer: <a href="editor-hasith.html">Hasith Vikasitha</a></p>
+      <p>Mobile: +94 71 907 5527</p>
+      <p><a href="mailto:hasith.20223265@iit.ac.lk">hasith.20223265@iit.ac.lk</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/hasithvikasitha" target="_blank" rel="noopener">Hasith Vikasitha</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>All rights reserved &copy; 2023 ReelWave</p>
+    <a href="#top" class="back-to-top">Back to top ↑</a>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

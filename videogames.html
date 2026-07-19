@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="theme-color" content="#120f1e">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Games — ReelWave</title>
+<meta name="description" content="Platforms, genres and legendary titles — a tour of video games on ReelWave.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="https://api.iconify.design/mdi:ticket-confirmation.svg?color=%23e8b84b">
+<style>
+  .platform-container, .game-type-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+  .platform, .game-type{ background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow-sm); }
+  .platform img, .game-type img{ width:100%; height:170px; object-fit:cover; }
+  .platform > div, .game-type > div{ padding:18px 20px 22px; }
+  .legendary-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:26px; }
+  .legendary-game{ background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:18px; box-shadow:var(--shadow-sm); }
+  .youtube-video{ border-radius:10px; overflow:hidden; aspect-ratio:16/9; }
+  .youtube-video iframe{ width:100%; height:100%; border:0; }
+  @media(max-width:900px){ .platform-container, .game-type-grid, .legendary-grid{ grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<header>
+  <div class="nav container">
+    <a href="index.html" class="logo">
+      <img src="Student04Photos/logo.jpeg" alt="ReelWave logo" class="pagelogo">
+      ReelWave
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar" id="primary-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="comments.html">Comments</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="sitemap.html">Site Map</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+  </div>
+</header>
+<div class="nav-scrim" id="nav-scrim"></div>
+
+
+<section id="main" class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Additional content</span>
+      <h1>Video games</h1>
+      <p class="lead">From simple pixelated diversions to immersive, cutting-edge worlds, video games let players become heroes, strategists and explorers — and esports has turned that play into a major spectator sport.</p>
+    </div>
+    <div class="hero-media">
+      <img src="Student04Photos/video_games_intro_image.jpeg" alt="Video game controller and screen" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section class="container">
+  <div class="section-head reveal"><span class="eyebrow">Where you play</span><h2 class="section-title">Platforms</h2></div>
+  <div class="platform-container">
+    <div class="platform reveal"><img src="Student04Photos/mobile_platform_image.jpeg" alt="Mobile games" loading="lazy" decoding="async"><div><h3>Mobile</h3><p>Convenient and addictive, mobile games span casual puzzles to intense multiplayer battles on the go.</p></div></div>
+    <div class="platform reveal"><img src="Student04Photos/pc_platform_image.jpeg" alt="PC games" loading="lazy" decoding="async"><div><h3>PC</h3><p>An extensive library of titles, from action shooters to strategy games, with rich customization and graphics.</p></div></div>
+    <div class="platform reveal"><img src="Student04Photos/console_platform_image.jpeg" alt="Console games" loading="lazy" decoding="async"><div><h3>Console</h3><p>Dedicated hardware for exclusive titles and seamless integration with your living-room entertainment setup.</p></div></div>
+  </div>
+</section>
+
+<section class="container">
+  <div class="section-head reveal"><span class="eyebrow">Pick your genre</span><h2 class="section-title">Video game genres</h2></div>
+  <div class="game-type-grid">
+    <div class="game-type reveal"><img src="Student04Photos/action_game_image.jpeg" alt="Action games" loading="lazy" decoding="async"><div><h3>Action</h3><p>Fast-paced combat and daring feats that test reflexes and strategic thinking.</p></div></div>
+    <div class="game-type reveal"><img src="Student04Photos/adventure_game_image.jpeg" alt="Adventure games" loading="lazy" decoding="async"><div><h3>Adventure</h3><p>Gripping narratives and quests where player choices shape the outcome.</p></div></div>
+    <div class="game-type reveal"><img src="Student04Photos/fps_game_image.jpeg" alt="FPS games" loading="lazy" decoding="async"><div><h3>First-person shooter</h3><p>Fast, competitive combat from the protagonist's own point of view.</p></div></div>
+    <div class="game-type reveal"><img src="Student04Photos/racing_game_image.jpeg" alt="Racing games" loading="lazy" decoding="async"><div><h3>Racing</h3><p>High-speed vehicles, tight tracks and realistic physics for an adrenaline-fuelled ride.</p></div></div>
+    <div class="game-type reveal"><img src="Student04Photos/horror_game_image.jpeg" alt="Horror games" loading="lazy" decoding="async"><div><h3>Horror</h3><p>Atmospheric settings and sinister narratives built to unsettle and thrill.</p></div></div>
+  </div>
+</section>
+
+<section class="container">
+  <div class="section-head reveal"><span class="eyebrow">Fan favourites</span><h2 class="section-title">Legendary video games</h2></div>
+  <div class="legendary-grid">
+    <div class="legendary-game reveal"><h3>GTA V</h3><div class="youtube-video"><iframe src="https://www.youtube.com/embed/QkkoHAzjnUs" title="GTA V" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+    <div class="legendary-game reveal"><h3>Call of Duty</h3><div class="youtube-video"><iframe src="https://www.youtube.com/embed/bH1lHCirCGI" title="Call of Duty" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+    <div class="legendary-game reveal"><h3>Red Dead Redemption 2</h3><div class="youtube-video"><iframe src="https://www.youtube.com/embed/gmA6MrX81z4" title="RDR2" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+    <div class="legendary-game reveal"><h3>Forza Horizon 5</h3><div class="youtube-video"><iframe src="https://www.youtube.com/embed/FYH9n37B7Yw" title="Forza Horizon 5" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+    <div class="legendary-game reveal" style="grid-column:span 2; max-width:calc(50% - 13px);"><h3>Stray</h3><div class="youtube-video"><iframe src="https://www.youtube.com/embed/u84hRUQlaio" title="Stray" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-columns">
+    <div>
+      <div class="footer-brand-row"><img src="Student04Photos/logo.jpeg" alt="ReelWave logo" loading="lazy" decoding="async"><span>ReelWave</span></div>
+      <p class="brand-blurb">One hub for movies, sport, music and games — a full-stack coursework site built and maintained by a four-person student team.</p>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="comments.html">Comments</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="sitemap.html">Site Map</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>More content</h5>
+      <ul>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="videogames.html">Video Games</a></li>
+        <li><a href="entertainment.html">Entertainment</a></li>
+        <li><a href="movies.html">Movies</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Page contact</h5>
+      <div class="developer-details">
+        <p>Developer: <a href="editor-hasith.html">Hasith Vikasitha</a></p>
+      <p>Mobile: +94 71 907 5527</p>
+      <p><a href="mailto:hasith.20223265@iit.ac.lk">hasith.20223265@iit.ac.lk</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/hasithvikasitha" target="_blank" rel="noopener">Hasith Vikasitha</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>All rights reserved &copy; 2023 ReelWave</p>
+    <a href="#top" class="back-to-top">Back to top ↑</a>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

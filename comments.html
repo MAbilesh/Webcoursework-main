@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="theme-color" content="#120f1e">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback — ReelWave</title>
+<meta name="description" content="Tell us how we're doing — rate your experience and share feedback on ReelWave.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="https://api.iconify.design/mdi:ticket-confirmation.svg?color=%23e8b84b">
+<style>
+  .rate{ display:flex; flex-direction:row-reverse; justify-content:center; gap:8px; margin:24px 0; }
+  .rate h5{
+    width:44px; height:44px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    background:var(--surface); border:1px solid var(--border); font-family:var(--font-mono); font-weight:500;
+    margin:0; cursor:pointer; transition:.15s; color:var(--text-dim);
+  }
+  .rate h5.selected, .rate h5:hover, .rate h5:hover ~ h5{ background:var(--gold); color:#1a1428; border-color:var(--gold); }
+  .button{ display:none; }
+  .popup{
+    position:fixed; inset:0; background:rgba(10,8,18,.7); display:none; align-items:center; justify-content:center; z-index:100;
+  }
+  .popup.show{ display:flex; }
+  .popup > *:first-child{ background:var(--surface); border:1px solid var(--border-strong); border-radius:var(--radius);
+    padding:34px; max-width:420px; text-align:center; box-shadow:var(--shadow); }
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<header>
+  <div class="nav container">
+    <a href="index.html" class="logo">
+      <img src="image/logoimg.jpeg" alt="ReelWave logo" class="pagelogo">
+      ReelWave
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar" id="primary-nav">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="comments.html" class="active">Comments</a></li>
+      <li><a href="quiz.html">Quiz</a></li>
+      <li><a href="sitemap.html">Site Map</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+  </div>
+</header>
+<div class="nav-scrim" id="nav-scrim"></div>
+
+
+<section id="main" class="container" style="max-width:720px;">
+  <div class="section-head reveal center" style="margin:0 auto 30px;">
+    <span class="eyebrow">We'd love to hear from you</span>
+    <h1 class="section-title">How did we do?</h1>
+    <p>How satisfied were you with our website today? Choose a score from 0 to 10, where 0 is extremely dissatisfied and 10 is extremely satisfied.</p>
+  </div>
+
+  <form id="comment" class="card reveal">
+    <div class="rate">
+      <h5 title="10/10">10</h5><h5 title="9/10">9</h5><h5 title="8/10">8</h5><h5 title="7/10">7</h5>
+      <h5 title="6/10">6</h5><h5 title="5/10">5</h5><h5 title="4/10">4</h5><h5 title="3/10">3</h5>
+      <h5 title="2/10">2</h5><h5 title="1/10">1</h5><h5 title="0/10">0</h5>
+    </div>
+    <div class="button">
+      <input type="radio" id="star10" name="rating" value="10">
+      <input type="radio" id="star9" name="rating" value="9">
+      <input type="radio" id="star8" name="rating" value="8">
+      <input type="radio" id="star7" name="rating" value="7">
+      <input type="radio" id="star6" name="rating" value="6">
+      <input type="radio" id="star5" name="rating" value="5">
+      <input type="radio" id="star4" name="rating" value="4">
+      <input type="radio" id="star3" name="rating" value="3">
+      <input type="radio" id="star2" name="rating" value="2">
+      <input type="radio" id="star1" name="rating" value="1">
+      <input type="radio" id="star0" name="rating" value="0">
+    </div>
+    <div class="comment-form">
+      <label for="feedback">What's the main reason for that rating?</label>
+      <input type="text" id="feedback" name="feedback" required>
+
+      <label for="category">How easy was it to find what you were looking for?</label>
+      <input type="text" id="category" name="category" required>
+
+      <label for="option">Next time, how would you prefer to reach us? (optional)</label>
+      <select id="option" name="option">
+        <option value="">— Please select —</option>
+        <option>Phone</option>
+        <option>Website</option>
+        <option>Webchat</option>
+        <option>Social media</option>
+        <option>Email</option>
+      </select>
+    </div>
+    <button type="submit" id="submit-btn" class="btn btn-primary" style="margin-top:22px;">Submit feedback</button>
+  </form>
+</section>
+
+<footer>
+  <div class="footer-columns">
+    <div>
+      <div class="footer-brand-row"><img src="image/logoimg.jpeg" alt="ReelWave logo" loading="lazy" decoding="async"><span>ReelWave</span></div>
+      <p class="brand-blurb">One hub for movies, sport, music and games — a full-stack coursework site built and maintained by a four-person student team.</p>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="comments.html">Comments</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="sitemap.html">Site Map</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>More content</h5>
+      <ul>
+        <li><a href="books.html">Books</a></li>
+        <li><a href="videogames.html">Video Games</a></li>
+        <li><a href="entertainment.html">Entertainment</a></li>
+        <li><a href="movies.html">Movies</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Page contact</h5>
+      <div class="developer-details">
+        <p>Developer: <a href="editor-sandali.html">Page Editor</a></p>
+      <p>Mobile: +94 70 395 9156</p>
+      <p><a href="mailto:sandali.20223289@iit.ac.lk">sandali.20223289@iit.ac.lk</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com/in/sandalivithanage" target="_blank" rel="noopener">Sandali Vithanage</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>All rights reserved &copy; 2023 ReelWave</p>
+    <a href="#top" class="back-to-top">Back to top ↑</a>
+  </div>
+</footer>
+
+<div class="popup">
+  <div>
+    <h3>Thank you!</h3>
+    <p>We appreciate you taking the time to share your feedback with us today.</p>
+    <button onclick="closePopup()" class="btn btn-primary">Close</button>
+  </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>

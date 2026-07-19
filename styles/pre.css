@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+*{
+  font-family: 'Press Start 2P', cursive;
+  scroll-behavior: smooth;
+}
+body{
+  background: url(../img/let.jpg);
+  background-size: cover;
+}
+
+h1{
+  font-size: 55px;
+  color: yellow;
+  padding-top: 180px;
+  text-align: center;
+  text-shadow: 2px 2px 4px #000000;
+}
+
+h1 {
+  animation: title-animation 3s infinite;
+}
+
+@keyframes title-animation {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+ol{
+  list-style-type: upper-roman;
+}
+#names{
+  font-size: 25px;
+  padding-top: 12%;
+  padding-left: 83%;
+  color: rgb(206, 129, 6);
+  font-weight: bold;
+}
+ol .n2{
+  margin-top: 20px;
+}
+ol .n3{
+  margin-top: 20px;
+  margin-bottom: 20px;
+}

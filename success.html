@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta name="theme-color" content="#120f1e">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payment Successful — ReelWave</title>
+<meta name="description" content="Your ReelWave order was placed successfully.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="https://api.iconify.design/mdi:ticket-confirmation.svg?color=%23e8b84b">
+<style>
+  .success-card{ animation: cardIn .5s ease both; }
+  @keyframes cardIn{ from{ opacity:0; transform:translateY(16px) scale(.98); } to{ opacity:1; transform:translateY(0) scale(1); } }
+  .check-circle{ width:70px; height:70px; margin:0 auto 18px; border-radius:50%; background:var(--teal); display:flex; align-items:center; justify-content:center; }
+  .check-path{ stroke-dasharray:24; stroke-dashoffset:24; animation: draw .5s .3s ease forwards; }
+  @keyframes draw{ to{ stroke-dashoffset:0; } }
+  @media (prefers-reduced-motion: reduce){ .success-card{ animation:none; } .check-path{ animation:none; stroke-dashoffset:0; } }
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<main id="main" style="min-height:100vh; display:flex; align-items:center; justify-content:center; padding:40px 20px;">
+  <div class="card center success-card" style="max-width:460px;">
+    <div class="check-circle">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none"><path class="check-path" d="M5 13l4 4L19 7" stroke="#12101c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </div>
+    <h1>Payment successful!</h1>
+    <p>Thanks for shopping with ReelWave — your order will arrive within 2 business days.</p>
+    <a href="shop.html" class="btn btn-primary">Back to shop</a>
+  </div>
+</main>
+<script src="main.js"></script>
+</body>
+</html>
